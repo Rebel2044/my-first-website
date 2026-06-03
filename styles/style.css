@@ -1,0 +1,125 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+
+    min-height: 98.3vh;
+}
+
+.girls article img {
+    height: 70vh;
+    width: auto;
+}
+
+#ciel-page {
+    background-image: url("Screenshot_16.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+#hanekawa-page {
+    background-image: url("descarga\ \(1\).jfif");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.girls {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+h1,
+.girls article h2 {
+    text-align: center;
+}
+
+#girl-details #main-container {
+    display: flex;
+    flex-grow: 1;
+    justify-content: center;
+
+}
+
+#girl-details main {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    flex-grow: 0;
+    padding: 0.5rem;
+    border: 0.2rem, solid black;
+
+}
+
+#ciel-page #girl-details main {
+    background-image: url("0263.webp")
+}
+
+#hanekawa-page #girl-details main {
+    background-image: url("peakpx.jpg")
+}
+
+#ciel-page #girl-details #main-container main div p,
+#ciel-page #girl-details #main-container main div h1 {
+    font-size: 17px;
+    font-family: Nunito;
+    color: rgb(213, 245, 255);
+    background-color: rgb(0 0 0 / 50%);
+}
+
+#hanekawa-page #girl-details #main-container main div p,
+#hanekawa-page #girl-details #main-container main div h1 {
+    font-size: 19px;
+    font-family: Playfair+Display;
+    font-style: oblique;
+    color: rgb(255, 202, 177);
+    background-color: rgb(0 0 0 / 50%);
+
+}
+
+#girl-details main div {
+    max-width: 500px;
+}
+
+#girl-details main div img {
+    max-width: inherit;
+}
+
+#main-picture {
+    height: 90vh;
+    width: auto;
+}
+
+#girl-details {
+    display: flex;
+}
+
+#corner-details p {
+    font-family: Roboto+Slab;
+    color: beige;
+}
+
+#corner-details img {
+    height: 100px;
+    width: auto;
+}
+
+#senjou-corner p {
+    font-family: Roboto+Slab;
+    color: rgb(255, 217, 217);
+}
+
+#senjou-corner img {
+    height: 100px;
+    width: auto;
+}
+
+
+
+
+aside {
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+}

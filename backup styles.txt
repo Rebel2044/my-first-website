@@ -1,0 +1,31 @@
+.girls {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+h1,
+.girls article h2 {
+    text-align: center;
+}
+
+#girl-details main {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+#main-picture {
+    height: 800px;
+    width: auto;
+}
+
+#girl-details {
+    display: flex;
+}
+
+#corner-details {
+    display: flex;
+    justify-content: flex-end;
+    align-self: flex-end;
+}
